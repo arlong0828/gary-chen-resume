@@ -50,7 +50,7 @@ def build():
     story+=section("精選專案")+[
       block("碩士論文｜智慧物流路徑最佳化","2024/11–2025/06｜Applied Soft Computing 投稿｜2025 崇越論文大賞特優",["解決二層級、多倉庫、多日、多時期、容量限制且具同時取送需求之車輛路徑問題。","提出 Hybrid NSGA-II，結合 3D K-Means、Clarke-Wright 儲蓄法與 Local Search，同時最小化營運成本與車輛數。"]),
       block("無人化商店實作","JavaScript・Keras CNN・ONNX Runtime Web・Cloudflare Workers（原版：Django・Azure）",["整合商品辨識、人臉登入與結帳流程；以約 1,000 張商品影像訓練 CNN，辨識準確率達 95% 以上。","將原 Django 系統改寫為瀏覽器端辨識的線上展示版，影像不需上傳：store.gary-cheng.com"]),
-      block("Noty 智能筆記工具","JavaScript・Cloudflare Workers・D1・Workers AI・WebAssembly（原版：PHP・MySQL・Flask）",["支援帳號、分類、收藏、垃圾桶與 AI 生成筆記，並整合中英文關鍵字分析與視覺化圖表。","改寫為無伺服器架構，採伺服器端登入驗證並隔離各使用者的資料：noty.gary-cheng.com"])
+      block("Noty 智能筆記工具","PHP・MySQL・JavaScript・Flask",["支援帳號、分類、收藏、垃圾桶及分享，並整合中英文關鍵字分析與視覺化圖表。"])
     ]
     story+=section("學歷、證照與語言")
     for a,b in [("2023/09–2025/08","國立高雄科技大學｜資訊管理學系 碩士"),("2019/09–2023/06","國立澎湖科技大學｜資訊管理系 學士"),("證照／獎項","OCA Java SE 8｜2025 第十八屆崇越論文大賞特優"),("語言","中文：精通｜英文：中等｜日文：略懂")]: story.append(KeepTogether([Paragraph(a,s["RMeta"]),Paragraph(b,s["RBody"]),Spacer(1,1*mm)]))
